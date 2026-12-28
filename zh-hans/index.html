@@ -155,7 +155,7 @@ html:not(.vivo) .cuadro{position:relative;aspect-ratio:3/2}
 html:not(.vivo) .cuadro:first-child{grid-column:1/-1;aspect-ratio:auto;height:calc(var(--alto)*.6);margin:0 0 max(var(--alto)*.24,170px) calc(var(--m) + (100% - 2*var(--m))*.35 + 2.6vw)}
 .gl:not(.vivo) #trabajo .texto{position:absolute;top:0;left:var(--m);width:calc((100% - 2*var(--m))*.35)}
 
-/* PosterLab: el cuadro cuelga a la derecha y se cambia con palabras, como las piezas de BannerMotion */
+/* PosterLab: el cuadro cuelga a la derecha y se cambia con palabras, como las piezas de MotionCrayon */
 .ajustes{position:absolute;z-index:3;display:flex;justify-content:space-between;align-items:center;font:500 clamp(14px,1.12vw,17px)/1.4 "Inter Hilo",system-ui,sans-serif}
 .ajustes div{display:flex;gap:clamp(14px,1.9vw,30px)}
 .ajustes label{position:relative;cursor:pointer;-webkit-tap-highlight-color:transparent}
@@ -189,8 +189,8 @@ html:not(.gl) :is(.ajustes,.agarre){display:none}
 .pedido.dicho b s,.pedido em.vivo s{color:var(--cobalto)}
 .pedido.va s{color:#0A0D1040;transition-duration:.16s}
 .pedido.va b s{color:#2D41EC59}
-#bannermotion .nota{transition:opacity .2s}
-#bannermotion .nota.tapada{opacity:0}
+#motioncrayon .nota{transition:opacity .2s}
+#motioncrayon .nota.tapada{opacity:0}
 .marco{position:relative;aspect-ratio:3/2;margin-top:calc(var(--alto)*.075);background:#EDF0F1;overflow:hidden}
 .acto .marco canvas{inset:0;top:0;width:100%;height:100%;z-index:0;opacity:0;transition:opacity .4s}
 .acto .marco.lista canvas{opacity:1}
@@ -298,9 +298,9 @@ html:not(.vivo) .cuadro:first-child{height:calc(var(--alto)*.56);margin:0 0 200p
 html:not(.gl) .cuadro:first-child{margin:0}
 .foto.hebras{position:static;display:block;order:2;translate:none;width:100%;margin-top:32px}
 .plana #hebras .escena{display:flex;flex-direction:column}
-.vivo #bannermotion{height:auto}
-#bannermotion .escena,html:not(.vivo) #bannermotion .escena{position:relative;height:auto;padding:max(var(--alto)*.09,var(--barra)*1.75) var(--m) calc(var(--alto)*.12 + 100px)}
-#bannermotion .texto{padding:0}
+.vivo #motioncrayon{height:auto}
+#motioncrayon .escena,html:not(.vivo) #motioncrayon .escena{position:relative;height:auto;padding:max(var(--alto)*.09,var(--barra)*1.75) var(--m) calc(var(--alto)*.12 + 100px)}
+#motioncrayon .texto{padding:0}
 .obra{position:relative;right:auto;top:auto;width:auto;margin-top:44px}
 .obra .pedido{font-size:clamp(18.5px,min(6vw,3.4vh),34px)}
 .marco{aspect-ratio:3/2;margin:calc(26px + var(--alto)*.034) auto 0;max-width:calc(var(--alto)*.93)}
@@ -357,7 +357,7 @@ html:not(.vivo) .acto .escena{min-height:0}
 @media(max-width:480px){nav div>a[href="#nudo"]{display:none}}
 :is(:lang(ja),:lang(ko),:lang(zh),:lang(ar),:lang(hi)) body :not(h1,h1 *,.yo){letter-spacing:0!important}
 html:lang(ko){word-break:keep-all}
-:is(:lang(ar),:lang(hi)) .proyecto h2{letter-spacing:-.035em!important}
+:is(:lang(ar),:lang(hi),:lang(ja),:lang(ko),:lang(zh)) .proyecto h2{letter-spacing:-.035em!important}
 main .proyecto h2:lang(ar){direction:ltr!important;text-align:right}
 :is(h2,h3):lang(ja){word-break:auto-phrase;line-break:strict}
 @media(max-aspect-ratio:1/1){:is(.nudo,.acto,.concreto) h2:lang(ja){font-size:min(11.2vw,7.6vh)}.proyecto h2:lang(ja){font-size:min(12.4vw,7.6vh)}}
@@ -419,10 +419,10 @@ html:lang(ar) :is(main,footer) :is(p,h2,h3,dt,dd,button):not(.cargo,.redes,.corr
     <button class="tirar" type="button" aria-pressed="false" aria-label="拉线，点亮 HDR"><span>以 HDR 或 SDR 查看</span></button>
   </div>
 </section>
-<section class="acto proyecto" id="bannermotion" style="--n:2.2">
+<section class="acto proyecto" id="motioncrayon" style="--n:2.2">
   <div class="escena">
     <div class="texto">
-      <h2>BannerMotion</h2>
+      <h2>MotionCrayon</h2>
       <h3>横幅、视频和 HTML，聊着就做好。</h3>
       <p>写下需求，就能得到一则 HTML5 动画广告或一段视频。</p>
       <p>自有产品，尚未发布。动画引擎由我从零写起，编译器让广告可直接用于 Google Ads 和 Amazon DSP。每件作品都由其他模型审查。</p>
@@ -1394,7 +1394,7 @@ const corte = (() => {
   };
 })();
 
-/* ---------- 5. BannerMotion: un pedido escrito y la pieza que nace de él ---------- */
+/* ---------- 5. MotionCrayon: un pedido escrito y la pieza que nace de él ---------- */
 const PLANO = `uniform vec2 R;uniform vec4 B;out vec2 p;void main(){p=mix(B.xy,B.zw,vec2(gl_VertexID&1,gl_VertexID>>1));gl_Position=vec4((p+vec2(0.,48.))/R*2.-1.,0,1)*vec4(1,-1,1,1);}`;
 /* Las piezas miden 1 de ancho y 2b de alto, con el origen al centro */
 const LLENO = `uniform float b;out vec2 p;void main(){vec2 q=vec2(gl_VertexID&1,gl_VertexID>>1)*2.-1.;p=q*vec2(.5,b);gl_Position=vec4(q,0,1);}`;
@@ -1689,7 +1689,7 @@ void main(){
   vec4 c=foto(vec2((i+f)/n-.5,y));c.rgb*=1.-(1.-W)*(im<.5?.10+.25*f:.52-.22*f);c.rgb+=.10*(1.-W)*smoothstep(.06,0.,im<.5?1.-f:f);o=c;
 }`];
 const pedidos = (() => {
-  const sec = $('#bannermotion'), caja = $('.escena', sec), lienzo = $('#trazo'), obra = $('.obra', sec), marco = $('.marco', sec), tela = $('#pieza'), mandos = $('.mandos', sec), tr = tramo(sec);
+  const sec = $('#motioncrayon'), caja = $('.escena', sec), lienzo = $('#trazo'), obra = $('.obra', sec), marco = $('.marco', sec), tela = $('#pieza'), mandos = $('.mandos', sec), tr = tramo(sec);
   const frases = $$('.pedido', sec), botones = $$('.mandos [data-k]', sec), pausa = $('.pausa', sec), avance = botones.map(x => $('i', x)), fijo = quieto.matches;
 
   /* --- El hilo --- */
@@ -2001,7 +2001,7 @@ function lamina() {
 }
 const MARCOS = { hilo: ['#171717', 0], cordillera: ['#f5f2eb', 0], canon: ['#7a4f32', 1], foto: ['#171717', 0] };
 const poster = (() => {
-  const sec = $('#posterlab'), lienzo = $('#cuadro'), escena = lienzo.parentElement, texto = $('.texto', sec), form = $('.ajustes', sec), obra = $('#bannermotion .obra'), mandos = $('.mandos', obra), agarre = $('.agarre', sec), aviso = $('.aviso', sec), tr = tramo(sec);
+  const sec = $('#posterlab'), lienzo = $('#cuadro'), escena = lienzo.parentElement, texto = $('.texto', sec), form = $('.ajustes', sec), obra = $('#motioncrayon .obra'), mandos = $('.mandos', obra), agarre = $('.agarre', sec), aviso = $('.aviso', sec), tr = tramo(sec);
   /* Una unidad son 76 cm: el cuadro es de 50 × 70 */
   const CM = 76, PASPARTU = .07, LISTON = .048, SOLAPA = .012, CUERDA = .13, ANCHO = 50, ALTO = 70, MAYOR = ALTO / CM + 2 * (PASPARTU + LISTON - SOLAPA);
   let gl, h, Q, vacio, tex = {}, e, W, H, k, xn, yn, arriba, abajo, movil = false, extra = 0, saludo = false, mano = null, clic = false;
@@ -2074,7 +2074,7 @@ const poster = (() => {
       const A = Math.max(altura(), quieto.matches ? 620 : 0); movil = lienzo.clientWidth <= A;
       extra = movil ? Math.max(0, Math.round(texto.offsetHeight + 28 - A)) : 0; sec.style.setProperty('--extra', extra + 'px');
       tr.mide(); [W, H] = medirActo(lienzo); const u = medidaHilo.U, b = barra.offsetHeight, X = pedidos.salida(W);
-      /* La línea de opciones cae donde caen los mandos de BannerMotion, con la misma columna */
+      /* La línea de opciones cae donde caen los mandos de MotionCrayon, con la misma columna */
       const o = dentro(obra, obra.parentElement), f = dentro(mandos, obra.parentElement), fy = movil ? A * .5 - 44 : f.y;
       yn = b + A * (movil ? .015 : .045); k = Math.min(W * (movil ? .7 : .33), (fy - (movil ? 26 : 44) - yn) / (MAYOR + CUERDA)); xn = movil ? W * .5 : W * .745;
       form.style.cssText = `left:${o.x}px;top:${fy}px;width:${o.w}px`;
