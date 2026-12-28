@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Se cortó el hilo · Eliecer Valerio</title>
+<style>
+@font-face{font-family:"Inter Hilo";src:url(data:font/woff2;base64,__FONT__) format("woff2");font-weight:400 600;font-display:block}
+*{margin:0;box-sizing:border-box}
+html{background:#F7F9F9;color:#0B0D10;-webkit-font-smoothing:antialiased}
+body{font-family:"Inter Hilo",system-ui,sans-serif;min-height:100vh;min-height:100svh;display:grid;align-content:center;gap:clamp(28px,5vh,52px);padding:80px 0;overflow-x:hidden}
+h1{font-size:clamp(46px,9.4vw,150px);line-height:.96;letter-spacing:-.045em;font-weight:600;padding:0 clamp(20px,4.45vw,80px)}
+svg{display:block;width:62vw;height:auto;overflow:visible}
+a{justify-self:start;margin-left:clamp(20px,4.45vw,80px);font-size:18px;font-weight:500;line-height:44px;color:#2438E8;text-decoration-thickness:1px;text-underline-offset:5px}
+a:focus-visible{outline:2px solid #2438E8;outline-offset:4px}
+.cabo{animation:tira .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes tira{from{transform:translateX(-100%)}}
+@media(prefers-reduced-motion:reduce){.cabo{animation:none}}
+@media(max-width:700px){svg{width:78vw}}
+</style>
+</head>
+<body>
+<h1>Se cortó<br>el hilo.</h1>
+<svg viewBox="0 0 900 120" aria-hidden="true"><defs>
+<linearGradient id="t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5B70FF"/><stop offset=".45" stop-color="#2A40F0"/><stop offset="1" stop-color="#1B2BC4"/></linearGradient>
+<filter id="s" x="-5%" y="-40%" width="110%" height="220%"><feDropShadow dx="9" dy="15" stdDeviation="8" flood-color="#080D29" flood-opacity=".2"/></filter></defs>
+<g class="cabo"><path filter="url(#s)" fill="url(#t)" d="M-20 58C120 20 240 22 380 50S640 92 884 40L900 74C650 128 520 112 372 84S120 56 -20 92Z"/></g></svg>
+<a href="/">Volver al inicio</a>
+</body>
+</html>

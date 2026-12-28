@@ -1,0 +1,87 @@
+Eliecer Valerio, senior full-stack ontwikkelaar
+Eliecer Valerio, senior full-stack ontwikkelaar. Full stack is de draad van begin tot eind vasthouden.
+Hoofdmenu
+Hoe ik werk
+Werk
+Contact
+Concreet
+Senior full-stack ontwikkelaar
+Full stack is de draad vasthouden |van begin tot eind.
+Het scherm dat je aanraakt, de server die antwoordt en de dag dat alles live gaat. Als één persoon het doet, raakt er tussen de stappen niets verloren.
+Elk |project |heeft een |knoop.
+Eerst de vorm.
+Een prototype om aan te trekken, te verbeteren en over te doen zolang veranderen nog makkelijk is.
+Dan wat je aanraakt.
+Een heldere interface die laat zien wat erachter gebeurt en niet in de weg zit.
+Tot slot wat het draagt.
+Data, server en publicatie: het deel dat niet mag buigen.
+Peperkorrels vallen in een glazen fles tegen een kleikleurige achtergrond.
+Roodachtige zandsteenwanden, door water in golven gesleten.
+Twee handen vormen klei op een draaischijf.
+Iemand loopt over de duinen de zon tegemoet.
+Zet foto’s en video om naar HDR.
+Eigen product, al uitgebracht. Op het web, op iPhone, iPad en Mac, en als desktopapp voor Mac en Windows. Het werkt ook als hulpmiddel voor AI-assistenten.
+Naar makehdr.com
+Voorbeeldvideo van Coverr; foto’s van Paul Van Cotthem, Jared Sluyter en Raechel Romero. De omzetting naar HDR komt van MakeHDR.
+Aan de draad trekken: het HDR-licht aandoen
+Bekijk in HDR of SDR
+Dit scherm is niet HDR. Je ziet de SDR-versie en de draad verandert dat niet.
+Deze browser toont de foto niet in HDR. Het blijft SDR.
+Deze browser speelt de HDR-video niet af. Het blijft SDR.
+Hetzelfde beeld, in HDR. Trek nog eens om terug te gaan.
+HDR wordt geladen.
+Trek aan de draad om het licht aan te doen.
+Banners, video en HTML, al pratend.
+Je schrijft een verzoek en krijgt een geanimeerde HTML5-advertentie of een video.
+Eigen product, nog niet gelanceerd. Ik schreef de animatie-engine helemaal zelf, en een compiler maakt de advertenties klaar voor Google Ads en Amazon DSP. Andere modellen controleren elk stuk.
+Het verzoek typt zichzelf: dit is een demo. Opus 5.6 maakte de stukken in code voor deze pagina; ze komen niet uit de app.
+Voorbeeldverzoek: 
+“Een advertentie voor mijn bakkerij, *Miga Lenta*: laat het brood [1:langzaam rijzen] en zo [2:de letters wegduwen].”
+“Voor mijn paraplu’s, *Chubasco*: laat het [1:op de letters regenen] tot [2:de paraplu opengaat] en het eronder [3:helemaal droog] is.”
+“Een festival, *Jazz en el Muelle*: laat [1:de naam trillen] als [2:de snaren van een contrabas].”
+“Mijn boekwinkel heet *Doblez*: laat [1:een boek opengaan] en uit het papier [2:een stad verrijzen].”
+Advertentie voor 
+Kies een stuk
+: bekijk het stuk
+Stukken pauzeren
+Pauze
+Stukken hervatten
+Verder
+Miga Lenta: een brood rijst, duwt de letters van de naam weg en wordt goudbruin.
+Chubasco: het regent op de naam; uit de letter b komt een rode paraplu die opengaat, en eronder blijft alles droog.
+Jazz en el Muelle: de naam bestaat uit snaren die boven zee trillen, met de maan weerspiegeld.
+Doblez: een boek gaat open en uit de pagina’s verrijst een papieren stad die haar ramen verlicht.
+Posterwinkel in Costa Rica.
+Project voor een klant, al online. Gemaakt met Next.js, Payload CMS, Postgres en S3.
+Naar posterlabcr.com
+Sleep de lijst om hem te draaien. De posters komen niet uit de catalogus en je foto verlaat je browser niet.
+Eén draad, veel vezels.
+Er werken dag en nacht programmeeragents aan mijn projecten. Een graaf verdeelt de taken, elke agent heeft een eigen kopie van de code en een tweede lus redt degene die vastlopen.
+Wat ze maken controleer ik met mijn eigen evaluaties en tests.
+Ik bouwde {omc}, de bedrijfssite van Omnicom Group, en doe alle nieuwe ontwikkeling ervan. Ik bouwde ook de pagina van Agentic Operating Model, het model van Omnicom en Adobe om marketing te coördineren met AI-agents: {adobe}.
+Eliecer op vijf kaarten
+Nu
+Senior Developer, sinds november 2023
+Eerder
+Apps in React en Angular, en interactieve 3D-scènes
+Waarmee
+React, Next.js, Node.js, PostgreSQL, Three.js en Swift
+Tempo
+Ruim 17.000
+GitHub-bijdragen in 12 maanden, op 288 verschillende dagen; de meeste in privérepository’s
+Waar
+Op afstand. Spaans en Engels
+Wat is jouw knoop?
+E-mail kopiëren
+Gekopieerd
+Taal
+Upload je foto
+Andere foto
+Jouw foto
+Gebergte
+Canyon
+Je foto blijft in deze browser: hij wordt niet verstuurd of bewaard.
+Dat bestand kon niet open. Probeer een foto in JPG, PNG of WebP.
+Het beeld kon niet laden.
+De draad
+Draai de lijst

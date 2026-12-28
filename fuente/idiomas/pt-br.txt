@@ -1,0 +1,87 @@
+Eliecer Valerio, programador full stack sênior
+Eliecer Valerio, programador full stack sênior. Full stack é levar o fio de ponta a ponta.
+Principal
+Como trabalho
+Trabalho
+Contato
+Em concreto
+Programador full stack sênior
+Full stack é levar o fio |de ponta a ponta.
+A tela que se toca, o servidor que responde e o dia em que tudo entra no ar. Quando uma só pessoa cuida disso, nada se perde entre uma etapa e outra.
+Todo |projeto |tem um |nó.
+Primeiro, a forma.
+Um protótipo para apertar, corrigir e refazer enquanto mudar ainda é fácil.
+Depois, o que se toca.
+Uma interface clara, que deixa ver o que acontece por trás e não atrapalha.
+No fim, o que sustenta.
+Dados, servidor e publicação: a parte que não pode dobrar.
+Grãos de pimenta caem em uma garrafa de vidro, sobre um fundo cor de argila.
+Paredes de arenito avermelhado, onduladas pela água.
+Duas mãos moldam o barro em um torno.
+Uma pessoa caminha pelas dunas de frente para o sol.
+Converte fotos e vídeo para HDR.
+Produto próprio, já publicado. Na web, no iPhone, iPad e Mac, e no desktop para Mac e Windows. Também funciona como ferramenta para assistentes de IA.
+Ver makehdr.com
+Vídeo de amostra do Coverr; fotos de Paul Van Cotthem, Jared Sluyter e Raechel Romero. A conversão para HDR é do MakeHDR.
+Puxar o fio: acender a luz HDR
+Ver em HDR ou em SDR
+Esta tela não é HDR. Você vê a versão SDR, e o fio não muda isso.
+Este navegador não mostra a foto em HDR. Fica a versão SDR.
+Este navegador não reproduz o vídeo HDR. Fica a versão SDR.
+O mesmo quadro, em HDR. Puxe de novo para voltar.
+Carregando o HDR.
+Puxe o fio para acender a luz.
+Banners, vídeo e HTML, conversando.
+Você escreve um pedido e recebe um anúncio HTML5 animado ou um vídeo.
+Produto próprio, ainda não lançado. Escrevi o motor de animação do zero, e um compilador deixa os anúncios prontos para Google Ads e Amazon DSP. Outros modelos revisam cada peça.
+O pedido se escreve sozinho: é uma demonstração. As peças foram criadas em código pelo Opus 5.6 para esta página; não saíram do app.
+Pedido de amostra: 
+“Um anúncio para minha padaria, *Miga Lenta*: que o pão [1:cresça devagar] e vá [2:empurrando as letras].”
+“Para meus guarda-chuvas, *Chubasco*: que [1:chova sobre as letras] até [2:o guarda-chuva se abrir] e embaixo ficar [3:tudo seco].”
+“Um festival, *Jazz en el Muelle*: que [1:o nome vibre] como [2:as cordas de um contrabaixo].”
+“Minha livraria se chama *Doblez*: que [1:um livro se abra] e do papel [2:se levante uma cidade].”
+Anúncio de 
+Escolher uma peça
+: ver a peça
+Pausar as peças
+Pausar
+Continuar as peças
+Continuar
+Miga Lenta: um pão cresce, empurra as letras do nome e fica dourado.
+Chubasco: chove sobre o nome; da letra b sai um guarda-chuva vermelho que se abre, e embaixo tudo fica seco.
+Jazz en el Muelle: o nome é feito de cordas que vibram sobre o mar, com o reflexo da lua.
+Doblez: um livro se abre e de suas páginas se levanta uma cidade de papel que acende as janelas.
+Loja de pôsteres na Costa Rica.
+Projeto para um cliente, já publicado. Feito com Next.js, Payload CMS, Postgres e S3.
+Ver posterlabcr.com
+Arraste o quadro para girá-lo. Os pôsteres não são do catálogo e sua foto não sai do seu navegador.
+Um fio, muitos filamentos.
+Tenho agentes de programação trabalhando a toda hora nos meus projetos. Um grafo distribui as tarefas, cada agente tem sua própria cópia do código e um segundo ciclo resgata os que travam.
+O que eles produzem eu reviso com minhas próprias avaliações e testes.
+Construí o {omc}, o site corporativo do Omnicom Group, e cuido de todo o seu desenvolvimento novo. Também construí a página do Agentic Operating Model, o modelo da Omnicom e da Adobe para coordenar o marketing com agentes de IA: {adobe}.
+Dados de Eliecer, em cinco cartões
+Hoje
+Senior Developer, desde novembro de 2023
+Antes
+Apps em React e Angular, e cenas 3D interativas
+Com quê
+React, Next.js, Node.js, PostgreSQL, Three.js e Swift
+Ritmo
+Mais de 17.000
+contribuições no GitHub em 12 meses, em 288 dias diferentes; a maioria em repositórios privados
+Onde
+Remoto. Espanhol e inglês
+Qual é o seu nó?
+Copiar e-mail
+Copiado
+Idioma
+Envie sua foto
+Trocar foto
+Sua foto
+Cordilheira
+Cânion
+Sua foto fica neste navegador: não é enviada nem salva.
+Não consegui abrir esse arquivo. Tente uma foto em JPG, PNG ou WebP.
+Não foi possível carregar a imagem.
+O fio
+Girar o quadro

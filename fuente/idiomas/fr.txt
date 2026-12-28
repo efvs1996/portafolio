@@ -1,0 +1,87 @@
+Eliecer Valerio, développeur full stack senior
+Eliecer Valerio, développeur full stack senior. Le full stack, c’est tenir le fil d’un bout à l’autre.
+Principal
+Ma méthode
+Projets
+Contact
+En bref
+Développeur full stack senior
+Le full stack, c’est tenir le fil |d’un bout à l’autre.
+L’écran que l’on touche, le serveur qui répond et le jour où tout passe en production. Quand une seule personne s’en charge, rien ne se perd d’une étape à l’autre.
+Tout |projet |a son |nœud.
+D’abord, la forme.
+Un prototype à serrer, à corriger et à refaire tant que changer reste facile.
+Ensuite, ce que l’on touche.
+Une interface claire, qui laisse voir ce qui se passe derrière et ne gêne pas.
+Enfin, ce qui soutient.
+Données, serveur et mise en ligne : la partie qui ne doit pas plier.
+Des grains de poivre tombent dans une bouteille en verre, sur un fond couleur argile.
+Des parois de grès rougeâtre, ondulées par l’eau.
+Deux mains façonnent l’argile sur un tour de potier.
+Une personne marche dans les dunes, face au soleil.
+Convertit photos et vidéos en HDR.
+Mon propre produit, déjà en ligne. Sur le web, sur iPhone, iPad et Mac, et en application de bureau pour Mac et Windows. Il sert aussi d’outil aux assistants IA.
+Voir makehdr.com
+Vidéo d’exemple de Coverr ; photos de Paul Van Cotthem, Jared Sluyter et Raechel Romero. La conversion en HDR vient de MakeHDR.
+Tirer le fil : allumer la lumière HDR
+Voir en HDR ou en SDR
+Cet écran n’est pas HDR. Vous voyez la version SDR et le fil n’y change rien.
+Ce navigateur n’affiche pas la photo en HDR. Elle reste en SDR.
+Ce navigateur ne lit pas la vidéo HDR. Elle reste en SDR.
+La même image, en HDR. Tirez encore pour revenir.
+Chargement du HDR.
+Tirez le fil pour allumer la lumière.
+Bannières, vidéo et HTML, en conversant.
+Vous écrivez une demande et recevez une annonce HTML5 animée ou une vidéo.
+Mon propre produit, pas encore lancé. J’ai écrit le moteur d’animation à partir de zéro, et un compilateur prépare les annonces pour Google Ads et Amazon DSP. D’autres modèles vérifient chaque création.
+La demande s’écrit toute seule : c’est une démonstration. Opus 5.6 a créé ces pièces en code pour cette page ; elles ne sortent pas de l’application.
+Exemple de demande : 
+« Une annonce pour ma boulangerie, *Miga Lenta* : que le pain [1:lève lentement] et finisse par [2:pousser les lettres]. »
+« Pour mes parapluies, *Chubasco* : qu’il [1:pleuve sur les lettres] jusqu’à ce que [2:le parapluie s’ouvre] et que dessous [3:tout soit sec]. »
+« Un festival, *Jazz en el Muelle* : que [1:le nom vibre] comme [2:les cordes d’une contrebasse]. »
+« Ma librairie s’appelle *Doblez* : qu’[1:un livre s’ouvre] et que du papier [2:s’élève une ville]. »
+Annonce de 
+Choisir une pièce
+ : voir la pièce
+Mettre les pièces en pause
+Pause
+Reprendre les pièces
+Reprendre
+Miga Lenta : un pain gonfle, pousse les lettres du nom et dore.
+Chubasco : il pleut sur le nom ; de la lettre b sort un parapluie rouge qui s’ouvre, et dessous tout reste sec.
+Jazz en el Muelle : le nom est fait de cordes qui vibrent au-dessus de la mer, avec le reflet de la lune.
+Doblez : un livre s’ouvre et de ses pages s’élève une ville de papier qui allume ses fenêtres.
+Une boutique d’affiches au Costa Rica.
+Projet pour un client, déjà en ligne. Réalisé avec Next.js, Payload CMS, Postgres et S3.
+Voir posterlabcr.com
+Faites glisser le cadre pour le tourner. Les affiches ne viennent pas du catalogue et votre photo ne quitte pas votre navigateur.
+Un fil, plusieurs brins.
+Des agents de programmation travaillent à toute heure sur mes projets. Un graphe répartit les tâches, chaque agent a sa propre copie du code et une seconde boucle secourt ceux qui se bloquent.
+Je vérifie ce qu’ils produisent avec mes propres évaluations et tests.
+J’ai construit {omc}, le site institutionnel d’Omnicom Group, et j’assure tout son nouveau développement. J’ai aussi construit la page d’Agentic Operating Model, le modèle d’Omnicom et d’Adobe pour coordonner le marketing avec des agents IA : {adobe}.
+Eliecer en cinq cartes
+Aujourd’hui
+Senior Developer, depuis novembre 2023
+Avant
+Applications React et Angular, et scènes 3D interactives
+Outils
+React, Next.js, Node.js, PostgreSQL, Three.js et Swift
+Rythme
+Plus de 17 000
+contributions sur GitHub en 12 mois, sur 288 jours différents ; la plupart dans des dépôts privés
+Où
+À distance. Espagnol et anglais
+Quel est votre nœud ?
+Copier l’e-mail
+Copié
+Langue
+Ajoutez votre photo
+Changer de photo
+Votre photo
+Cordillère
+Canyon
+Votre photo reste dans ce navigateur : elle n’est ni envoyée ni enregistrée.
+Impossible d’ouvrir ce fichier. Essayez une photo JPG, PNG ou WebP.
+L’image n’a pas pu se charger.
+Le fil
+Tourner le cadre

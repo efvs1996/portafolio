@@ -1,0 +1,87 @@
+Eliecer Valerio, programador full stack senior
+Eliecer Valerio, programador full stack senior. Full stack es llevar el hilo de punta a punta.
+Principal
+Cómo trabajo
+Trabajo
+Contacto
+En concreto
+Programador full stack senior
+Full stack es llevar el hilo |de punta a punta.
+La pantalla que se toca, el servidor que responde y el día en que todo sale a producción. Cuando lo lleva una sola persona, nada se pierde entre un paso y el otro.
+Todo |proyecto |tiene un |nudo.
+Primero, la forma.
+Un prototipo para apretar, corregir y volver a hacer mientras cambiar todavía es fácil.
+Después, lo que se toca.
+Una interfaz clara, que deja ver lo que pasa detrás y no estorba.
+Al final, lo que sostiene.
+Datos, servidor y publicación: la parte que no se debe doblar.
+Granos de pimienta caen en una botella de vidrio, sobre un fondo color arcilla.
+Paredes de arenisca rojiza, onduladas por el agua.
+Dos manos dan forma al barro en un torno.
+Una persona camina por las dunas con el sol de frente.
+Convierte fotos y video a HDR.
+Producto propio, publicado. En la web, en iPhone, iPad y Mac, y en escritorio para Mac y Windows. También funciona como herramienta para asistentes de IA.
+Ver makehdr.com
+Video de muestra de Coverr; fotos de Paul Van Cotthem, Jared Sluyter y Raechel Romero. La conversión a HDR es de MakeHDR.
+Tirar del hilo: encender la luz HDR
+Ver en HDR o en SDR
+Esta pantalla no es HDR. Se ve la versión SDR y el hilo no la cambia.
+Este navegador no muestra la foto en HDR. Se queda la SDR.
+Este navegador no reproduce el video HDR. Se queda el SDR.
+El mismo cuadro, en HDR. Tira otra vez para volver.
+Cargando el HDR.
+Tira del hilo para encender la luz.
+Banners, video y HTML, conversando.
+Escribes un pedido y recibes un anuncio HTML5 animado o un video.
+Producto propio, todavía sin lanzar. Escribí desde cero el motor de animación, y un compilador deja los anuncios listos para Google Ads y Amazon DSP. Otros modelos revisan cada pieza.
+El pedido se escribe solo: es una demostración. Las piezas las creó Opus 5.6 en código para esta página; no salieron de la app.
+Pedido de muestra: 
+“Un anuncio para mi panadería, *Miga Lenta*: que el pan [1:suba despacio] y vaya [2:empujando las letras].”
+“Para mis paraguas, *Chubasco*: que [1:llueva sobre las letras] hasta que [2:el paraguas se abra] y debajo quede [3:todo seco].”
+“Un festival, *Jazz en el Muelle*: que [1:el nombre vibre] como [2:las cuerdas de un contrabajo].”
+“Mi librería se llama *Doblez*: que [1:un libro se abra] y del papel [2:se levante una ciudad].”
+Anuncio de 
+Elegir una pieza
+: ver la pieza
+Pausar las piezas
+Pausar
+Seguir con las piezas
+Seguir
+Miga Lenta: un pan crece, empuja las letras del nombre y se dora.
+Chubasco: llueve sobre el nombre; de la letra b sale un paraguas rojo que se abre y todo queda seco debajo.
+Jazz en el Muelle: el nombre está hecho de cuerdas que vibran sobre el mar, con la luna reflejada.
+Doblez: un libro se abre y de sus páginas se levanta una ciudad de papel que enciende sus ventanas.
+Tienda de pósters en Costa Rica.
+Proyecto para un cliente, ya publicado. Hecho con Next.js, Payload CMS, Postgres y S3.
+Ver posterlabcr.com
+Arrastra el cuadro para girarlo. Los pósters no son del catálogo y tu foto no sale de tu navegador.
+Un hilo, muchas hebras.
+Tengo agentes de programación trabajando a toda hora en mis proyectos. Un grafo reparte las tareas, cada agente tiene su propia copia del código y un segundo ciclo rescata a los que se atascan.
+Lo que producen lo reviso con mis propias evaluaciones y pruebas.
+Construí {omc}, el sitio corporativo de Omnicom Group, y llevo todo su desarrollo nuevo. También construí la página de Agentic Operating Model, el modelo de Omnicom y Adobe para coordinar el marketing con agentes de IA: {adobe}.
+Datos de Eliecer, en cinco tarjetas
+Hoy
+Senior Developer, desde noviembre de 2023
+Antes
+Apps en React y Angular, y escenas 3D interactivas
+Con qué
+React, Next.js, Node.js, PostgreSQL, Three.js y Swift
+Ritmo
+Más de 17.000
+contribuciones en GitHub en 12 meses, en 288 días distintos; la mayoría en repositorios privados
+Dónde
+En remoto. Español e inglés
+¿Cuál es tu nudo?
+Copiar correo
+Copiado
+Idioma
+Sube tu foto
+Cambiar foto
+Tu foto
+Cordillera
+Cañón
+Tu foto se queda en este navegador: no se envía ni se guarda.
+No pude abrir ese archivo. Prueba con una foto en JPG, PNG o WebP.
+No se pudo cargar la imagen.
+El hilo
+Girar el cuadro

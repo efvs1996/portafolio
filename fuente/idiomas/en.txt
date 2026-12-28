@@ -1,0 +1,87 @@
+Eliecer Valerio, senior full-stack developer
+Eliecer Valerio, senior full-stack developer. Full stack means carrying the thread from end to end.
+Main
+How I work
+Work
+Contact
+The facts
+Senior full-stack developer
+Full stack means carrying the thread |from end to end.
+The screen you touch, the server that answers and the day it all goes live. When one person carries it, nothing gets lost between one step and the next.
+Every |project |has a |knot.
+First, the shape.
+A prototype to squeeze, fix and do over while change is still easy.
+Then, what you touch.
+A clear interface that shows what is going on behind it and stays out of the way.
+Last, what holds it up.
+Data, server and release: the part that must not bend.
+Peppercorns fall into a glass bottle against a clay-coloured background.
+Reddish sandstone walls, shaped into waves by water.
+Two hands shape clay on a potter’s wheel.
+A person walks across the dunes towards the sun.
+Turns photos and video into HDR.
+My own product, live now. On the web, on iPhone, iPad and Mac, and as a desktop app for Mac and Windows. It also works as a tool for AI assistants.
+Visit makehdr.com
+Sample video from Coverr; photos by Paul Van Cotthem, Jared Sluyter and Raechel Romero. The HDR conversion is by MakeHDR.
+Pull the thread: turn on the HDR light
+View in HDR or SDR
+This screen is not HDR. You are seeing the SDR version, and the thread won’t change it.
+This browser can’t show the photo in HDR. It stays in SDR.
+This browser can’t play the HDR video. It stays in SDR.
+The same frame, in HDR. Pull again to go back.
+Loading the HDR version.
+Pull the thread to turn on the light.
+Banners, video and HTML, by conversation.
+You write a request and get back an animated HTML5 ad or a video.
+My own product, not launched yet. I wrote the animation engine from scratch, and a compiler gets the ads ready for Google Ads and Amazon DSP. Other models review every piece.
+The request types itself: this is a demo. Opus 5.6 created the pieces in code for this page; they did not come out of the app.
+Sample request: 
+“An ad for my bakery, *Miga Lenta*: let the bread [1:rise slowly] and start [2:pushing the letters].”
+“For my umbrellas, *Chubasco*: let it [1:rain on the letters] until [2:the umbrella opens] and underneath it’s [3:all dry].”
+“A festival, *Jazz en el Muelle*: make [1:the name vibrate] like [2:the strings of a double bass].”
+“My bookshop is called *Doblez*: have [1:a book open] and from the paper [2:a city rise up].”
+Ad for 
+Choose a piece
+: view the piece
+Pause the pieces
+Pause
+Resume the pieces
+Resume
+Miga Lenta: a loaf grows, pushes the letters of the name and turns golden.
+Chubasco: it rains on the name; a red umbrella comes out of the letter b, opens, and everything below stays dry.
+Jazz en el Muelle: the name is made of strings that vibrate over the sea, with the moon reflected.
+Doblez: a book opens and a paper city rises from its pages and lights its windows.
+A poster shop in Costa Rica.
+A client project, live now. Built with Next.js, Payload CMS, Postgres and S3.
+Visit posterlabcr.com
+Drag the frame to turn it. The posters aren’t from the catalog, and your photo never leaves your browser.
+One thread, many strands.
+I have coding agents working around the clock on my projects. A graph hands out the tasks, each agent has its own copy of the code, and a second loop rescues the ones that get stuck.
+I check what they produce with my own evaluations and tests.
+I built {omc}, Omnicom Group’s corporate site, and I handle all of its new development. I also built the page for Agentic Operating Model, the Omnicom and Adobe model for coordinating marketing with AI agents: {adobe}.
+Facts about Eliecer, on five cards
+Now
+Senior Developer, since November 2023
+Before
+React and Angular apps, and interactive 3D scenes
+Tools
+React, Next.js, Node.js, PostgreSQL, Three.js and Swift
+Pace
+Over 17,000
+GitHub contributions in 12 months, on 288 different days; most of them in private repositories
+Where
+Remote. Spanish and English
+What’s your knot?
+Copy email
+Copied
+Language
+Upload your photo
+Change photo
+Your photo
+Mountains
+Canyon
+Your photo stays in this browser: it is not sent or saved.
+I couldn’t open that file. Try a JPG, PNG or WebP photo.
+The image couldn’t load.
+The thread
+Turn the frame

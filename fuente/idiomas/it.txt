@@ -1,0 +1,87 @@
+Eliecer Valerio, sviluppatore full stack senior
+Eliecer Valerio, sviluppatore full stack senior. Full stack è portare il filo da un capo all’altro.
+Principale
+Come lavoro
+Lavori
+Contatti
+In concreto
+Sviluppatore full stack senior
+Full stack è portare il filo |da un capo all’altro.
+Lo schermo che si tocca, il server che risponde e il giorno in cui tutto va online. Quando se ne occupa una sola persona, tra un passo e l’altro non si perde nulla.
+Ogni |progetto |ha un |nodo.
+Prima, la forma.
+Un prototipo da stringere, correggere e rifare finché cambiare è ancora facile.
+Poi, ciò che si tocca.
+Un’interfaccia chiara, che lascia vedere cosa succede dietro e non intralcia.
+Infine, ciò che sostiene.
+Dati, server e pubblicazione: la parte che non deve piegarsi.
+Grani di pepe cadono in una bottiglia di vetro, su uno sfondo color argilla.
+Pareti di arenaria rossiccia, modellate a onde dall’acqua.
+Due mani modellano l’argilla sul tornio.
+Una persona cammina tra le dune con il sole di fronte.
+Converte foto e video in HDR.
+Un mio prodotto, già pubblicato. Sul web, su iPhone, iPad e Mac, e come app desktop per Mac e Windows. Funziona anche come strumento per assistenti IA.
+Vai a makehdr.com
+Video di esempio di Coverr; foto di Paul Van Cotthem, Jared Sluyter e Raechel Romero. La conversione in HDR è di MakeHDR.
+Tirare il filo: accendere la luce HDR
+Guarda in HDR o in SDR
+Questo schermo non è HDR. Vedi la versione SDR e il filo non la cambia.
+Questo browser non mostra la foto in HDR. Resta in SDR.
+Questo browser non riproduce il video HDR. Resta in SDR.
+La stessa inquadratura, in HDR. Tira di nuovo per tornare.
+Caricamento dell’HDR.
+Tira il filo per accendere la luce.
+Banner, video e HTML, conversando.
+Scrivi una richiesta e ricevi un annuncio HTML5 animato o un video.
+Un mio prodotto, non ancora lanciato. Ho scritto da zero il motore di animazione, e un compilatore prepara gli annunci per Google Ads e Amazon DSP. Altri modelli controllano ogni pezzo.
+La richiesta si scrive da sola: è una dimostrazione. I pezzi li ha creati Opus 5.6 in codice per questa pagina; non sono usciti dall’app.
+Richiesta di esempio: 
+“Un annuncio per il mio panificio, *Miga Lenta*: che il pane [1:cresca piano] e vada [2:spingendo le lettere].”
+“Per i miei ombrelli, *Chubasco*: che [1:piova sulle lettere] finché [2:l’ombrello si apre] e sotto resta [3:tutto asciutto].”
+“Un festival, *Jazz en el Muelle*: che [1:il nome vibri] come [2:le corde di un contrabbasso].”
+“La mia libreria si chiama *Doblez*: che [1:un libro si apra] e dalla carta [2:si alzi una città].”
+Annuncio di 
+Scegli un pezzo
+: guarda il pezzo
+Metti in pausa i pezzi
+Pausa
+Riprendi i pezzi
+Riprendi
+Miga Lenta: un pane cresce, spinge le lettere del nome e si dora.
+Chubasco: piove sul nome; dalla lettera b esce un ombrello rosso che si apre e sotto tutto resta asciutto.
+Jazz en el Muelle: il nome è fatto di corde che vibrano sul mare, con la luna riflessa.
+Doblez: un libro si apre e dalle sue pagine si alza una città di carta che accende le finestre.
+Negozio di poster in Costa Rica.
+Progetto per un cliente, già online. Fatto con Next.js, Payload CMS, Postgres e S3.
+Vai a posterlabcr.com
+Trascina il quadro per girarlo. I poster non sono del catalogo e la tua foto non esce dal tuo browser.
+Un filo, tanti capi.
+Ho agenti di programmazione che lavorano a ogni ora sui miei progetti. Un grafo distribuisce i compiti, ogni agente ha la propria copia del codice e un secondo ciclo recupera quelli che si bloccano.
+Quello che producono lo controllo con le mie valutazioni e i miei test.
+Ho costruito {omc}, il sito istituzionale di Omnicom Group, e ne curo tutto il nuovo sviluppo. Ho costruito anche la pagina di Agentic Operating Model, il modello di Omnicom e Adobe per coordinare il marketing con agenti IA: {adobe}.
+Eliecer in cinque carte
+Oggi
+Senior Developer, da novembre 2023
+Prima
+App in React e Angular, e scene 3D interattive
+Con cosa
+React, Next.js, Node.js, PostgreSQL, Three.js e Swift
+Ritmo
+Più di 17.000
+contributi su GitHub in 12 mesi, in 288 giorni diversi; la maggior parte in repository privati
+Dove
+Da remoto. Spagnolo e inglese
+Qual è il tuo nodo?
+Copia l’e-mail
+Copiato
+Lingua
+Carica la tua foto
+Cambia foto
+La tua foto
+Cordigliera
+Canyon
+La tua foto resta in questo browser: non viene inviata né salvata.
+Non riesco ad aprire il file. Prova con una foto JPG, PNG o WebP.
+Impossibile caricare l’immagine.
+Il filo
+Gira il quadro

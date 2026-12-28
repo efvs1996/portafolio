@@ -1,0 +1,87 @@
+Eliecer Valerio, Senior-Full-Stack-Entwickler
+Eliecer Valerio, Senior-Full-Stack-Entwickler. Full Stack heißt, den Faden von Anfang bis Ende zu führen.
+Hauptmenü
+Arbeitsweise
+Projekte
+Kontakt
+Konkret
+Senior-Full-Stack-Entwickler
+Full Stack heißt, den Faden zu führen, |von Anfang bis Ende.
+Der Bildschirm, den man berührt, der Server, der antwortet, und der Tag, an dem alles live geht. Liegt das in einer Hand, geht zwischen den Schritten nichts verloren.
+Jedes |Projekt |hat einen |Knoten.
+Zuerst die Form.
+Ein Prototyp zum Festziehen, Korrigieren und Neumachen, solange Ändern noch leicht ist.
+Dann das, was man berührt.
+Eine klare Oberfläche, die zeigt, was dahinter passiert, und nicht im Weg steht.
+Am Ende das, was trägt.
+Daten, Server und Veröffentlichung: der Teil, der sich nicht biegen darf.
+Pfefferkörner fallen in eine Glasflasche vor tonfarbenem Hintergrund.
+Rötliche Sandsteinwände, vom Wasser zu Wellen geformt.
+Zwei Hände formen Ton auf einer Töpferscheibe.
+Eine Person geht über die Dünen der Sonne entgegen.
+Wandelt Fotos und Videos in HDR um.
+Eigenes Produkt, bereits veröffentlicht. Im Web, auf iPhone, iPad und Mac sowie als Desktop-App für Mac und Windows. Es funktioniert auch als Werkzeug für KI-Assistenten.
+Zu makehdr.com
+Beispielvideo von Coverr; Fotos von Paul Van Cotthem, Jared Sluyter und Raechel Romero. Die Umwandlung in HDR stammt von MakeHDR.
+Am Faden ziehen: das HDR-Licht einschalten
+In HDR oder SDR ansehen
+Dieser Bildschirm ist nicht HDR-fähig. Zu sehen ist die SDR-Version, und der Faden ändert daran nichts.
+Dieser Browser zeigt das Foto nicht in HDR. Es bleibt bei SDR.
+Dieser Browser spielt das HDR-Video nicht ab. Es bleibt bei SDR.
+Dasselbe Bild in HDR. Noch einmal ziehen, um zurückzugehen.
+HDR wird geladen.
+Zieh am Faden, um das Licht einzuschalten.
+Banner, Video und HTML im Gespräch.
+Du schreibst einen Wunsch und bekommst eine animierte HTML5-Anzeige oder ein Video.
+Eigenes Produkt, noch nicht gestartet. Die Animations-Engine habe ich von Grund auf geschrieben, und ein Compiler macht die Anzeigen fertig für Google Ads und Amazon DSP. Andere Modelle prüfen jedes Stück.
+Der Wunsch schreibt sich von selbst: Das ist eine Demo. Opus 5.6 hat die Stücke als Code für diese Seite erstellt; sie stammen nicht aus der App.
+Beispielwunsch: 
+„Eine Anzeige für meine Bäckerei *Miga Lenta*: Das Brot soll [1:langsam aufgehen] und dabei [2:die Buchstaben wegschieben].“
+„Für meine Regenschirme, *Chubasco*: Es soll [1:auf die Buchstaben regnen], bis [2:der Schirm aufgeht] und darunter [3:alles trocken] ist.“
+„Ein Festival, *Jazz en el Muelle*: [1:Der Name soll schwingen] wie [2:die Saiten eines Kontrabasses].“
+„Meine Buchhandlung heißt *Doblez*: [1:Ein Buch soll aufgehen] und aus dem Papier [2:eine Stadt aufsteigen].“
+Anzeige für 
+Ein Stück auswählen
+: Stück ansehen
+Stücke anhalten
+Anhalten
+Stücke fortsetzen
+Weiter
+Miga Lenta: Ein Brot geht auf, schiebt die Buchstaben des Namens weg und wird goldbraun.
+Chubasco: Es regnet auf den Namen; aus dem Buchstaben b kommt ein roter Schirm, der sich öffnet, und darunter bleibt alles trocken.
+Jazz en el Muelle: Der Name besteht aus Saiten, die über dem Meer schwingen, in dem sich der Mond spiegelt.
+Doblez: Ein Buch geht auf, und aus seinen Seiten erhebt sich eine Papierstadt, deren Fenster angehen.
+Ein Postershop in Costa Rica.
+Kundenprojekt, bereits online. Gebaut mit Next.js, Payload CMS, Postgres und S3.
+Zu posterlabcr.com
+Zieh am Bild, um es zu drehen. Die Poster sind nicht aus dem Katalog, und dein Foto verlässt deinen Browser nicht.
+Ein Faden, viele Fasern.
+Bei meinen Projekten arbeiten rund um die Uhr Programmier-Agenten. Ein Graph verteilt die Aufgaben, jeder Agent hat seine eigene Kopie des Codes, und eine zweite Schleife rettet die, die feststecken.
+Was sie liefern, prüfe ich mit meinen eigenen Auswertungen und Tests.
+Ich habe {omc} gebaut, die Unternehmensseite der Omnicom Group, und verantworte die gesamte Neuentwicklung. Außerdem habe ich die Seite zum Agentic Operating Model gebaut, dem Modell von Omnicom und Adobe, um Marketing mit KI-Agenten zu koordinieren: {adobe}.
+Eliecer auf fünf Karten
+Heute
+Senior Developer, seit November 2023
+Davor
+Apps mit React und Angular sowie interaktive 3D-Szenen
+Womit
+React, Next.js, Node.js, PostgreSQL, Three.js und Swift
+Tempo
+Über 17.000
+GitHub-Beiträge in 12 Monaten, an 288 verschiedenen Tagen; die meisten in privaten Repositorys
+Wo
+Remote. Spanisch und Englisch
+Was ist dein Knoten?
+E-Mail kopieren
+Kopiert
+Sprache
+Foto hochladen
+Foto ändern
+Dein Foto
+Gebirge
+Canyon
+Dein Foto bleibt in diesem Browser: Es wird weder gesendet noch gespeichert.
+Diese Datei ließ sich nicht öffnen. Versuche ein Foto als JPG, PNG oder WebP.
+Das Bild konnte nicht geladen werden.
+Der Faden
+Bild drehen
